@@ -49,19 +49,29 @@ if (isset($_POST['login'])) {
 
 <h2>Login Page</h2>
 
-<form action="index.php" method="POST">
+<div class="wrapper">
+    <form action="">
+        <h1>Login</h1>
+        <div class="input-box">
+            <input type="text" placeholder="Username" required>
+        </div>
+        <div class="input-box">
+            <input type="password" placeholder="Password" required>
+        </div>
+        <div class="remember-forgot">
+            <label><input type="checkbox">Remember Me</label>
+            <a href="#">Forgot Password?</a>
+        </div>
 
-    <label>Username:</label><br>
-    <input type="text" name="username" required><br><br>
+        <button type="submit" class="btn">Login</button>
 
-    <label>Password:</label><br>
-    <input type="password" name="password" required><br><br>
+        <div class="register-link">
+            <p>Don't have an Account? <a href="#">Register Here!</a></p>
+        </div>
 
-    <button type="submit" name="login">Login</button>
-</form>
-
-<br>
-<button onclick="window.location.href='registration.php'">Create an Account</button>
+    </form>
+</div>
 
 </body>
 </html>
+
